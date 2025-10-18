@@ -1,4 +1,4 @@
-import type { Todo, TodoAction } from '../types/todo';
+import type { Todo, TodoAction } from '@/types/todo';
 
 export interface TodoState {
   todos: Todo[];
