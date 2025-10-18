@@ -1,9 +1,13 @@
+import { TodoForm } from "@/components/TodoForm"
+import { TodoList } from "@/components/TodoList"
 
 
 export const HomeView = () => {
   return (
     <div>
-      <h1 className="text-2xl">Home</h1>
+      <h1 className="text-3xl mb-5">Home</h1>
+      <TodoForm />
+      <TodoList />
     </div>
   )
 }

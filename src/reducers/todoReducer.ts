@@ -15,12 +15,12 @@ export const todoReducer = (state: TodoState, action: TodoAction): TodoState => 
     case 'TOGGLE_TODO':
       return {
         todos: state.todos.map((t) =>
-          t.id === action.payload ? { ...t, completed: !t.completed } : t
+          t.id === action.id ? { ...t, completed: !t.completed } : t
         ),
       };
 
     case 'DELETE_TODO':
-      return { todos: state.todos.filter((t) => t.id !== action.payload) };
+      return { todos: state.todos.filter((t) => t.id !== action.id) };
 
     default:
       return state;
