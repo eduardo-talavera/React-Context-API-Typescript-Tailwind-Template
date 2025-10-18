@@ -3,7 +3,7 @@ import { UIContext } from './UIContext';
 import { uiReducer, type UIState } from '../../reducers/uiReducer';
 
 
-const initialState: UIState = { showSideMenu: true };
+const initialState: UIState = { showSideMenu: false };
 
 export const UiProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [state, dispatch] = useReducer(uiReducer, initialState);
