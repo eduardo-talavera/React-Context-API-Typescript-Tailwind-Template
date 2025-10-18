@@ -1,4 +1,4 @@
-# React, React Router Dom, Redux, Vitest, Testing Library, Typescript, Tailwind Workflow
+# React, React Router Dom, Context API, Vitest, Testing Library, Typescript and Tailwind Template
 
 <br>
 
