@@ -1,16 +1,22 @@
 import { useTodos } from '@/contexts/todos/useTodos';
+import { useNavigate } from 'react-router-dom';
 
 export const TodoList = () => {
   const { todos, toggleTodo, deleteTodo } = useTodos();
+  const navigate = useNavigate();
 
   if (todos.length === 0) return <p>No hay tareas aún.</p>;
 
   return (
     <ul className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5'>
       {todos.map((todo) => (
-        <li key={todo.id} className='bg-white p-5 rounded shadow-md'>
+        <li 
+          key={todo.id} 
+          className='bg-white p-5 rounded shadow-md'
+        >
           <span
             className={`mr-5 cursor-pointer ${todo.completed ? 'line-through text-gray-400' : ''}`}
+            onClick={() => navigate(`/${todo.id}`)}
           >
             {todo.title}
           </span>
